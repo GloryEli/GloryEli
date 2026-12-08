@@ -15,7 +15,7 @@ A Data Enthusiast who loves to create.
 </div>
 
 
-- Check out my portfolio:   https://gliz23.github.io/ 
+- Check out my previous account:   https://github.com/Gliz23 
 
 - 📫 How to reach me:
                  Gmail:     gloryakoto148@gmail.com
